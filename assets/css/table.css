@@ -1,0 +1,52 @@
+/* Style du tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Style des en-têtes */
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* Style des cellules */
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Lignes alternées */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Lignes au survol */
+tr:hover {
+    background-color: #ddd;
+}
+
+/* Style du tableau lorsque vide ou avec peu de données */
+table.empty {
+    border: none;
+    text-align: center;
+}
+
+/* Style du message d'erreur ou de succès */
+.error-message {
+    color: red;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.success-message {
+    color: green;
+    font-size: 16px;
+    font-weight: bold;
+}

@@ -1,0 +1,75 @@
+<!-- Ajout de Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>Menu</h2>
+    <ul class="sidebar-nav">
+        <li><a href="/Ticketing/list/vol"><i class="fas fa-home"></i> Accueil</a></li>
+        <li><a href="/Ticketing/list/reservation"><i class="fas fa-calendar"></i> Gestion des R&eacuteservations</a></li>
+        <li><a href="/Ticketing/details/reservation"><i class="fas fa-list-alt"></i> D&eacutetails R&eacuteservations</a></li>
+        <li><a href="/Ticketing/disconnect/admin"><i class="fas fa-sign-out-alt"></i> D&eacuteconnexion</a></li>
+    </ul>
+</div>
+
+<!-- Styles CSS -->
+<style>
+    .sidebar {
+        width: 220px; /* Slightly wider for better spacing */
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradient background */
+        padding: 20px;
+        color: #fff;
+        font-family: 'Arial', sans-serif;
+        box-shadow: 2px 0 6px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+        z-index: 1000; /* Ensure it stays above content */
+    }
+
+    .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 24px;
+        color: #fff;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); /* Subtle shadow for readability */
+    }
+
+    .sidebar-nav {
+        list-style: none;
+        padding: 0;
+    }
+
+    .sidebar-nav li {
+        margin: 10px 0; /* Adjusted spacing */
+    }
+
+    .sidebar-nav a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px; /* Space between icon and text */
+        padding: 12px 15px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.1); /* Subtle overlay */
+        transition: background 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+    }
+
+    .sidebar-nav a:hover {
+        background: rgba(255, 255, 255, 0.3); /* Brighter hover effect */
+        transform: translateY(-2px); /* Slight lift on hover */
+    }
+
+    .sidebar-nav i {
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.9); /* Slightly brighter icons */
+        transition: color 0.3s ease;
+    }
+
+    .sidebar-nav a:hover i {
+        color: #e0eafc; /* Icon color change on hover */
+    }
+</style>
